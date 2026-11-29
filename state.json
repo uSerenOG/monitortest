@@ -622,7 +622,7 @@
       "productId" : "pokemon-me06-delta-reign-premium-checklane-1-pak",
       "name" : "Pokémon ME06 Delta Reign: Premium Checklane (1-pak)",
       "price" : 79.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-me06-delta-reign-premium-checklane-1-pak"
     }, {
       "site" : "maxgaming.dk",
