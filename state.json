@@ -454,7 +454,7 @@
       "productId" : "pokemon-24-pack-adventskalender-2026-battle-figure-multipack",
       "name" : "Pokémon 24-Pack Adventskalender 2026 Battle Figure Multipack",
       "price" : 399.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-24-pack-adventskalender-2026-battle-figure-multipack"
     }, {
       "site" : "maxgaming.dk",
@@ -1128,6 +1128,20 @@
       "price" : 1019.0,
       "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-playmat-mega-charizard-x-y-8ft"
+    }, {
+      "site" : "maxgaming.dk",
+      "productId" : "pokemon-gem-pack-vol-7-booster-box-simplified-chinese",
+      "name" : "Pokémon Gem Pack Vol 7 Booster Box (Simplified Chinese)",
+      "price" : 469.0,
+      "inStock" : false,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-gem-pack-vol-7-booster-box-simplified-chinese"
+    }, {
+      "site" : "maxgaming.dk",
+      "productId" : "pokemon-aura-seeker-booster-box-japansk",
+      "name" : "Pokémon Aura Seeker Booster Box (Japansk)",
+      "price" : 699.0,
+      "inStock" : false,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-aura-seeker-booster-box-japansk"
     } ],
     "br.dk" : [ {
       "site" : "br.dk",
