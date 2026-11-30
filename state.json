@@ -139,7 +139,7 @@
       "productId" : "pokemon-me06-delta-reign-elite-trainer-box",
       "name" : "Pokémon ME06 Delta Reign: Elite Trainer Box",
       "price" : 599.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-me06-delta-reign-elite-trainer-box"
     }, {
       "site" : "maxgaming.dk",
