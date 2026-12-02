@@ -300,7 +300,7 @@
       "productId" : "pokemon-30th-celebration-booster-box-simplified-chinese",
       "name" : "Pokémon 30th Celebration Booster Box (Simplified Chinese)",
       "price" : 1069.0,
-      "inStock" : false,
+      "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-30th-celebration-booster-box-simplified-chinese"
     }, {
       "site" : "maxgaming.dk",
@@ -1133,7 +1133,7 @@
       "productId" : "pokemon-gem-pack-vol-7-booster-box-simplified-chinese",
       "name" : "Pokémon Gem Pack Vol 7 Booster Box (Simplified Chinese)",
       "price" : 469.0,
-      "inStock" : false,
+      "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-gem-pack-vol-7-booster-box-simplified-chinese"
     }, {
       "site" : "maxgaming.dk",
