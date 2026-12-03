@@ -587,7 +587,7 @@
       "productId" : "pokemon-hisuian-zoroark-122-103-30th-celebration-japansk",
       "name" : "Pokémon Hisuian Zorua 122/103 30th Celebration (Japansk)",
       "price" : 44.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-hisuian-zoroark-122-103-30th-celebration-japansk"
     }, {
       "site" : "maxgaming.dk",
