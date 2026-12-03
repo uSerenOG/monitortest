@@ -1365,7 +1365,7 @@
       "productId" : "200385297",
       "name" : "Pokémon Tin Fall ex",
       "price" : 279.0,
-      "inStock" : false,
+      "inStock" : true,
       "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385297/"
     } ]
   }
