@@ -356,7 +356,7 @@
       "productId" : "pokemon-me04-chaos-rising-booster-bundle-6-pack",
       "name" : "Pokémon ME04 Chaos Rising Booster Bundle (6-Pack)",
       "price" : 449.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-me04-chaos-rising-booster-bundle-6-pack"
     }, {
       "site" : "maxgaming.dk",
