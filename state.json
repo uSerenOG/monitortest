@@ -321,7 +321,7 @@
       "productId" : "pokemon-30th-celebration-gen-1-9-collection-japanese-bundle",
       "name" : "Pokémon 30th Celebration Gen 1-9 Collection (Japanese)",
       "price" : 1999.0,
-      "inStock" : false,
+      "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-30th-celebration-gen-1-9-collection-japanese-bundle"
     }, {
       "site" : "maxgaming.dk",
