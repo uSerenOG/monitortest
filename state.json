@@ -188,7 +188,7 @@
       "productId" : "pokemon-me06-delta-reign-booster",
       "name" : "Pokémon ME06 Delta Reign: Booster",
       "price" : 49.0,
-      "inStock" : false,
+      "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-me06-delta-reign-booster"
     }, {
       "site" : "maxgaming.dk",
