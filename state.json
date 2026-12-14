@@ -1141,7 +1141,7 @@
       "productId" : "200397051",
       "name" : "Pokemon Elite Trainer Box: Mega Evolution Delta Reign samlekort box",
       "price" : 599.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.br.dk/produkter/pokemon-elite-trainer-box-mega-evolution-delta-reign-samlekort-box/200397051/"
     }, {
       "site" : "br.dk",
@@ -1337,7 +1337,7 @@
       "productId" : "200385297",
       "name" : "Pokémon Tin Fall ex",
       "price" : 279.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385297/"
     } ]
   }
