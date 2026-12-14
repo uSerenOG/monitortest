@@ -1306,18 +1306,18 @@
       "url" : "https://www.br.dk/produkter/pokemon-30th-lucario-sticker/200392805/"
     }, {
       "site" : "br.dk",
-      "productId" : "200385298",
-      "name" : "Pokemon Tin Fall ex",
-      "price" : 279.0,
-      "inStock" : true,
-      "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385298/"
-    }, {
-      "site" : "br.dk",
       "productId" : "200385299",
       "name" : "Pokémon Tin Fall ex",
       "price" : 279.0,
       "inStock" : true,
       "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385299/"
+    }, {
+      "site" : "br.dk",
+      "productId" : "200385298",
+      "name" : "Pokemon Tin Fall ex",
+      "price" : 279.0,
+      "inStock" : true,
+      "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385298/"
     }, {
       "site" : "br.dk",
       "productId" : "200385300",
