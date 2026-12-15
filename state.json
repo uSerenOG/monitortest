@@ -783,7 +783,7 @@
       "productId" : "pokemon-pro-binder-9-p-mega-charizard-x-y",
       "name" : "Pokémon Pro-Binder 9-P Mega Charizard X/Y",
       "price" : 199.0,
-      "inStock" : true,
+      "inStock" : false,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-pro-binder-9-p-mega-charizard-x-y"
     }, {
       "site" : "maxgaming.dk",
