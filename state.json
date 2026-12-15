@@ -1306,20 +1306,6 @@
       "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385298/"
     }, {
       "site" : "br.dk",
-      "productId" : "200392805",
-      "name" : "Pokémon 30th Lucario sticker ",
-      "price" : 249.0,
-      "inStock" : true,
-      "url" : "https://www.br.dk/produkter/pokemon-30th-lucario-sticker/200392805/"
-    }, {
-      "site" : "br.dk",
-      "productId" : "200385299",
-      "name" : "Pokémon Tin Fall ex",
-      "price" : 279.0,
-      "inStock" : true,
-      "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385299/"
-    }, {
-      "site" : "br.dk",
       "productId" : "200385300",
       "name" : "Pokémon samlemappe - Charizard",
       "price" : 249.0,
@@ -1327,11 +1313,25 @@
       "url" : "https://www.br.dk/produkter/pokemon-samlemappe-charizard/200385300/"
     }, {
       "site" : "br.dk",
+      "productId" : "200392805",
+      "name" : "Pokémon 30th Lucario sticker ",
+      "price" : 249.0,
+      "inStock" : true,
+      "url" : "https://www.br.dk/produkter/pokemon-30th-lucario-sticker/200392805/"
+    }, {
+      "site" : "br.dk",
       "productId" : "200392804",
       "name" : "Pokémon 30th Exeggutor sticker",
       "price" : 249.0,
       "inStock" : false,
       "url" : "https://www.br.dk/produkter/pokemon-30th-exeggutor-sticker/200392804/"
+    }, {
+      "site" : "br.dk",
+      "productId" : "200385299",
+      "name" : "Pokémon Tin Fall ex",
+      "price" : 279.0,
+      "inStock" : true,
+      "url" : "https://www.br.dk/produkter/pokemon-tin-fall-ex/200385299/"
     }, {
       "site" : "br.dk",
       "productId" : "200385297",
