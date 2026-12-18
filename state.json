@@ -1137,20 +1137,6 @@
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-tinkaton-deck-box"
     }, {
       "site" : "maxgaming.dk",
-      "productId" : "pokemon-blastoise-081-078-aura-seeker-japanese",
-      "name" : "Pokémon Blastoise 081/078 Aura Seeker (Japanese)",
-      "price" : 109.0,
-      "inStock" : true,
-      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-blastoise-081-078-aura-seeker-japanese"
-    }, {
-      "site" : "maxgaming.dk",
-      "productId" : "pokemon-riolu-085-078-aura-seeker-japanese",
-      "name" : "Pokémon Riolu 085/078 - Aura Seeker (Japanese)",
-      "price" : 49.0,
-      "inStock" : true,
-      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-riolu-085-078-aura-seeker-japanese"
-    }, {
-      "site" : "maxgaming.dk",
       "productId" : "pokemon-persian-089-078-aura-seeker-japanese",
       "name" : "Pokémon Persian 089/078 - Aura Seeker (Japanese)",
       "price" : 45.0,
@@ -1177,6 +1163,20 @@
       "price" : 349.0,
       "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-mega-garchomp-z-ex-111-078-aura-seeker-japanese"
+    }, {
+      "site" : "maxgaming.dk",
+      "productId" : "pokemon-blastoise-081-078-aura-seeker-japanese",
+      "name" : "Pokémon Blastoise 081/078 Aura Seeker (Japanese)",
+      "price" : 109.0,
+      "inStock" : true,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-blastoise-081-078-aura-seeker-japanese"
+    }, {
+      "site" : "maxgaming.dk",
+      "productId" : "pokemon-riolu-085-078-aura-seeker-japanese",
+      "name" : "Pokémon Riolu 085/078 - Aura Seeker (Japanese)",
+      "price" : 49.0,
+      "inStock" : true,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-riolu-085-078-aura-seeker-japanese"
     } ],
     "br.dk" : [ {
       "site" : "br.dk",
