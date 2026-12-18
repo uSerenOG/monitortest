@@ -1137,20 +1137,6 @@
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-tinkaton-deck-box"
     }, {
       "site" : "maxgaming.dk",
-      "productId" : "pokemon-persian-089-078-aura-seeker-japanese",
-      "name" : "Pokémon Persian 089/078 - Aura Seeker (Japanese)",
-      "price" : 45.0,
-      "inStock" : true,
-      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-persian-089-078-aura-seeker-japanese"
-    }, {
-      "site" : "maxgaming.dk",
-      "productId" : "pokemon-regigigas-090-078-aura-seeker-japanese",
-      "name" : "Pokémon Regigigas 090/078 - Aura Seeker (Japanese)",
-      "price" : 45.0,
-      "inStock" : true,
-      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-regigigas-090-078-aura-seeker-japanese"
-    }, {
-      "site" : "maxgaming.dk",
       "productId" : "pokemon-blastoise-081-078-aura-seeker-japanese",
       "name" : "Pokémon Blastoise 081/078 Aura Seeker (Japanese)",
       "price" : 109.0,
@@ -1163,6 +1149,20 @@
       "price" : 49.0,
       "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-riolu-085-078-aura-seeker-japanese"
+    }, {
+      "site" : "maxgaming.dk",
+      "productId" : "pokemon-persian-089-078-aura-seeker-japanese",
+      "name" : "Pokémon Persian 089/078 - Aura Seeker (Japanese)",
+      "price" : 45.0,
+      "inStock" : true,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-persian-089-078-aura-seeker-japanese"
+    }, {
+      "site" : "maxgaming.dk",
+      "productId" : "pokemon-regigigas-090-078-aura-seeker-japanese",
+      "name" : "Pokémon Regigigas 090/078 - Aura Seeker (Japanese)",
+      "price" : 45.0,
+      "inStock" : true,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-regigigas-090-078-aura-seeker-japanese"
     }, {
       "site" : "maxgaming.dk",
       "productId" : "pokemon-mega-absol-z-ex-sar-108-078-aura-seeker-japanese",
