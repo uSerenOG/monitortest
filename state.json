@@ -1144,6 +1144,13 @@
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-blastoise-081-078-aura-seeker-japanese"
     }, {
       "site" : "maxgaming.dk",
+      "productId" : "pokemon-mega-absol-z-ex-sar-108-078-aura-seeker-japanese",
+      "name" : "Pokémon MEGA Absol Z ex SAR 108/078 - Aura Seeker (Japanese)",
+      "price" : 349.0,
+      "inStock" : true,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-mega-absol-z-ex-sar-108-078-aura-seeker-japanese"
+    }, {
+      "site" : "maxgaming.dk",
       "productId" : "pokemon-persian-089-078-aura-seeker-japanese",
       "name" : "Pokémon Persian 089/078 - Aura Seeker (Japanese)",
       "price" : 45.0,
@@ -1156,13 +1163,6 @@
       "price" : 45.0,
       "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-regigigas-090-078-aura-seeker-japanese"
-    }, {
-      "site" : "maxgaming.dk",
-      "productId" : "pokemon-mega-absol-z-ex-sar-108-078-aura-seeker-japanese",
-      "name" : "Pokémon MEGA Absol Z ex SAR 108/078 - Aura Seeker (Japanese)",
-      "price" : 349.0,
-      "inStock" : true,
-      "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-mega-absol-z-ex-sar-108-078-aura-seeker-japanese"
     }, {
       "site" : "maxgaming.dk",
       "productId" : "pokemon-riolu-085-078-aura-seeker-japanese",
