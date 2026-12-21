@@ -1170,6 +1170,13 @@
       "price" : 49.0,
       "inStock" : true,
       "url" : "https://www.maxgaming.dk/dk/pokemon/pokemon-riolu-085-078-aura-seeker-japanese"
+    }, {
+      "site" : "maxgaming.dk",
+      "productId" : "gem-pack-vol-2-booster-box-chinese",
+      "name" : "Pokémon Gem Pack Vol 2 Booster Box (Simplified Chinese)",
+      "price" : 579.0,
+      "inStock" : false,
+      "url" : "https://www.maxgaming.dk/dk/pokemon/gem-pack-vol-2-booster-box-chinese"
     } ],
     "br.dk" : [ {
       "site" : "br.dk",
